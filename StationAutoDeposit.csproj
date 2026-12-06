@@ -1,0 +1,33 @@
+﻿<Project Sdk="Kiln.Sdk/0.2.0-dev.32.18">
+  <!-- A Kiln mod. Build: the output folder is the mod folder (StationAutoDeposit.dll + generated kiln.mod.json).
+         dotnet build -t:KilnDeploy -p:KilnServer=<server folder> [-p:KilnReload=true]   copy into <server>/kiln/mods/<id>
+         dotnet build -t:KilnPack                                                       <id>-<version>.zip
+       Every property is documented in Kiln.Sdk's Sdk/Kiln.Mod.targets and docs/kiln/modding/mdk.md.
+       mod-icon.png is the mod's icon in Kiln's menus and the launcher (a placeholder: replace it with a 256 x 256 PNG of
+       your own, docs/kiln/modding/mod-icons.md). -->
+  <PropertyGroup>
+    <KilnModId>station-auto-deposit</KilnModId>
+    <KilnModName>Station Auto Deposit</KilnModName>
+    <Version>1.0.0</Version>
+    <Description>Production stations move their finished items (and leftovers of an old recipe) into the Magic chests of their base, so they count for crafting; what a station makes with its current recipe also counts while still in it. Queued inputs stay. Only the host or server needs it.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <!-- Kiln's launcher shows a notice when a newer GitHub release exists (tag v1.2.3). -->
+    <KilnUpdatesRepository>CharosDX/station-auto-deposit</KilnUpdatesRepository>
+    <!-- Kiln service assemblies this mod uses (they ship with Kiln, never with the mod). -->
+    <KilnServices>Stations;Items</KilnServices>
+    <!-- Kiln features it needs (kiln.mod.json "features"; Kiln does not load it where one is off): tasks.pool for Kiln
+         tasks (Context.Tasks, docs/kiln/modding/tasks.md). -->
+    <!-- <KilnFeatures>tasks.pool</KilnFeatures> -->
+  </PropertyGroup>
+  <!-- Other mods this one needs:
+  <ItemGroup>
+    <KilnDependency Include="some-mod" Version="^1.0" />
+    <KilnDependency Include="nice-to-have" Version="*" Optional="true" />
+  </ItemGroup>
+  -->
+</Project>
+
+
+
+
+

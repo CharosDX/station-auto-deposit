@@ -1,0 +1,9 @@
+# Build output
+bin/
+obj/
+
+# Kiln's NuGet packages (download them yourself, see README)
+kiln-nuget/
+
+# Logs
+*.log
