@@ -8,7 +8,7 @@
   <PropertyGroup>
     <KilnModId>station-auto-deposit</KilnModId>
     <KilnModName>Station Auto Deposit</KilnModName>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Description>Production stations move their finished items (and leftovers of an old recipe) into the Magic chests of their base, so they count for crafting; what a station makes with its current recipe also counts while still in it. Queued inputs stay. Only the host or server needs it.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <!-- Kiln's launcher shows a notice when a newer GitHub release exists (tag v1.2.3). -->
